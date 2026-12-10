@@ -1,6 +1,6 @@
 # Luna Cycle — web prototype
 
-A local-first period and cycle tracker prototype. It is inspired by apps like Flo, but uses its own name, design and content.
+A local-first period and cycle tracker prototype.
 
 ## Features
 
